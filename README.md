@@ -95,7 +95,7 @@ _Add your Power BI dashboard screenshot here._
 
 Example:
 
-`![Customer Shopping Behavior Dashboard](images/dashboard.png)`
+`![Dashboard](PBI_Dashboard.png)`
 
 ## 6. Key Results & Insights
 
