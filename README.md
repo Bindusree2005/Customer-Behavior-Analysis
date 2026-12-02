@@ -91,9 +91,6 @@ The Power BI dashboard provides a visual overview of customer shopping behavior 
 
 **Dashboard Preview:**
 
-_Add your Power BI dashboard screenshot here._
-
-Example:
 
 ![Customer Shopping Behavior Dashboard](PBI_Dasboard.png)
 
