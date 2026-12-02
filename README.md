@@ -95,7 +95,7 @@ _Add your Power BI dashboard screenshot here._
 
 Example:
 
-`![Dashboard](PBI_Dashboard.png)`
+`![Dashboard](PBI_Dasboard.png)`
 
 ## 6. Key Results & Insights
 
